@@ -46,6 +46,12 @@
   letter-spacing: 0.05em;
 }
 
+.race-night__meta a,
+.consent-banner__text a {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
 
 .standings {
   margin-top: var(--space-md);
