@@ -39,6 +39,11 @@
   font-size: 0.75em;
   color: var(--accent);
   vertical-align: middle;
+  transition: transform 0.15s ease;
+}
+
+.site-nav__details[open] > .site-nav__summary::after {
+  transform: rotate(180deg);
 }
 
 
@@ -74,6 +79,7 @@
   align-items: center;
   gap: 0.45rem;
   width: 100%;
+  min-height: 2.75rem;
   box-sizing: border-box;
   color: var(--muted);
   padding: 0.38rem 1.15rem;
@@ -88,6 +94,12 @@
   color: var(--accent);
   background-color: rgba(40, 229, 100, 0.06);
   padding-left: 1.35rem;
+  box-shadow: inset 3px 0 0 var(--accent);
+}
+
+.site-nav__submenu a[aria-current="page"] {
+  color: var(--accent);
+  background-color: rgba(40, 229, 100, 0.08);
   box-shadow: inset 3px 0 0 var(--accent);
 }
 

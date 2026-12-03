@@ -50,6 +50,13 @@
       details.addEventListener('click', function (event) {
         if (event.target.closest('a')) details.open = false;
       });
+      /** Keep nav dropdowns mutually exclusive across mouse and keyboard toggles. */
+      details.addEventListener('toggle', function () {
+        if (!details.open) return;
+        navDetailsList.forEach(function (other) {
+          if (other !== details && other.open) other.open = false;
+        });
+      });
     });
   }
 
