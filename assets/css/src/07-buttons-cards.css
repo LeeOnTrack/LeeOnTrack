@@ -1,0 +1,98 @@
+@layer components {
+
+.race-night__card {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-self: start;
+}
+
+
+.race-night__card--wide {
+  grid-column: 1 / -1;
+}
+
+
+.race-night__card--standings {
+  grid-column: 1 / -1;
+  width: 100%;
+}
+
+
+.race-night__card--wide h4 {
+  margin: var(--space-md) 0 var(--space-sm);
+}
+
+
+.race-night__schedule,
+.race-night__info {
+  margin: 0 0 var(--space-md);
+  padding-left: var(--space-md);
+  color: var(--text);
+}
+
+
+.race-night__info li {
+  margin-bottom: var(--space-xs);
+  color: var(--muted);
+}
+
+
+.race-night__meta {
+  margin: var(--space-sm) 0 var(--space-md);
+  color: var(--muted);
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+
+.standings {
+  margin-top: var(--space-md);
+  overflow-x: auto;
+  background-color: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+
+.standings:focus-visible {
+  outline: 0.15rem solid var(--accent);
+  outline-offset: 0.15rem;
+}
+
+
+.standings__table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+
+
+.standings__table--champ {
+  display: block;
+  width: 100%;
+  min-width: 22rem;
+}
+
+
+.standings__table--champ thead,
+.standings__table--champ tbody {
+  display: block;
+  width: 100%;
+}
+
+
+.standings__table--champ tr {
+  display: grid;
+  grid-template-columns: 4rem 1fr 1fr;
+  align-items: center;
+  width: 100%;
+}
+
+
+.standings__table--champ th,
+.standings__table--champ td,
+.standings__table--champ .standings__cell--pos {
+  width: auto;
+}
+}

@@ -1,0 +1,202 @@
+@layer components {
+
+/* Desktop: gallery accordion becomes invisible chrome — always open,
+   summary hidden so it looks like the normal gallery section */
+@media (min-width: 64rem) {
+  .gallery__accordion {
+    background: none;
+    border: none;
+  }
+
+  .gallery__accordion > summary {
+    display: none;
+  }
+
+  .gallery__accordion .accordion__content {
+    padding: 0;
+  }
+
+  .gallery-week .gallery__accordion {
+    background: none;
+    border: none;
+  }
+
+  .gallery-week .gallery__accordion .accordion__content {
+    padding: 0;
+  }
+
+  .gallery-week .gallery__accordion > summary {
+    display: block;
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: var(--space-sm);
+    cursor: default;
+    padding-right: 0;
+    list-style: none;
+  }
+
+  .gallery-week .gallery__accordion > summary::after {
+    display: none;
+  }
+
+  .gallery-week .gallery__accordion > summary::-webkit-details-marker {
+    display: none;
+  }
+}
+
+
+/* Desktop: more breathing room around result tables */
+@media (min-width: 64rem) {
+  .standings__table--champ {
+    max-width: 54rem;
+    margin-inline: auto;
+  }
+
+  .standings__table th,
+  .standings__table td {
+    padding: var(--space-sm);
+  }
+
+  .accordion__content {
+    padding: 0 var(--space-lg) var(--space-lg);
+  }
+
+  .accordion__content h3,
+  .accordion__content .results-heading {
+    margin-top: var(--space-lg);
+  }
+
+  .accordion__content .standings {
+    margin-top: var(--space-md);
+  }
+
+  .accordion {
+    gap: var(--space-md);
+  }
+}
+
+
+.race-night__pos {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 2.25rem;
+  padding: 0.15rem 0.4rem;
+  border-radius: var(--radius);
+  font-weight: 700;
+  font-size: 0.85rem;
+  background-color: var(--border);
+  color: var(--text);
+}
+
+
+.race-night__pos--p1 {
+  background-color: #d4af37;
+  color: #1a1a1a;
+}
+
+
+.race-night__pos--p2 {
+  background-color: #c0c0c0;
+  color: #1a1a1a;
+}
+
+
+.race-night__pos--p3 {
+  background-color: #cd7f32;
+  color: #1a1a1a;
+}
+
+
+.race-night__details {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  margin: 0;
+}
+
+
+.race-night__panel {
+  padding: var(--space-md);
+  background-color: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+
+
+.race-night__panel .race-night__card {
+  background-color: var(--surface);
+}
+
+
+.race-night__details dt {
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.78rem;
+  color: var(--accent);
+  margin: 0 0 0.15rem;
+}
+
+
+.race-night__details dd {
+  margin: 0;
+  color: #ffffff;
+  font-size: 0.98rem;
+  line-height: 1.45;
+  padding-bottom: 0.55rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+
+.race-night__details dd:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+
+/* Desktop: roomier race night panel and cards */
+@media (min-width: 64rem) {
+  .race-night__panel {
+    padding: var(--space-lg);
+  }
+
+  .race-night__grid {
+    gap: var(--space-lg);
+  }
+
+  .race-night__card {
+    padding: var(--space-lg);
+  }
+
+  .race-night__details {
+    gap: var(--space-sm) var(--space-lg);
+  }
+
+  .race-night__schedule li,
+  .race-night__info li {
+    margin-bottom: var(--space-sm);
+  }
+}
+
+
+.card__media {
+  margin: calc(-1 * var(--space-md)) calc(-1 * var(--space-md)) var(--space-md);
+  aspect-ratio: 16 / 9;
+  background-color: var(--bg);
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+
+.card__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+}

@@ -170,7 +170,8 @@
   border-radius: 0.25rem;
 }
 
-.partner-card__specs li i {
+.partner-card__specs li i,
+.partner-card__specs li .icon {
   color: var(--accent);
   font-size: 0.72rem;
 }

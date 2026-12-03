@@ -1,0 +1,200 @@
+@layer components {
+
+.legal-content h2 {
+  margin-top: var(--space-md);
+  color: var(--text);
+}
+
+
+.legal-content ul {
+  margin: 0 0 var(--space-md);
+  padding-left: 1.25rem;
+}
+
+
+.legal-content li {
+  margin-bottom: var(--space-xs);
+}
+
+
+.code-of-conduct__intro,
+.rig__panel {
+  padding: var(--space-md);
+  margin-bottom: var(--space-md);
+  background-color: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+
+
+.rig__panel .rig__media {
+  margin: var(--space-md) auto;
+}
+
+
+/* Pimax partner card: single card across the bottom of the rig panel */
+.rig__panel .rig__partner {
+  width: 100%;
+  margin: var(--space-lg) 0 0;
+}
+
+
+.rig__panel .rig__partner h3 {
+  margin-top: 0;
+}
+
+
+.rig__partner-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-sm);
+  margin-top: var(--space-md);
+}
+
+
+.rig__panel .rig__partner .affiliate-disclosure {
+  margin: var(--space-md) 0 0;
+}
+
+
+.consent-banner {
+  position: fixed;
+  inset: auto 0 0 0;
+  z-index: 100;
+  padding: var(--space-md) 0;
+  background-color: var(--card);
+  border-top: 1px solid var(--border);
+  transform: translateY(100%);
+  transition: transform 0.25s ease;
+}
+
+
+.consent-banner.is-visible {
+  transform: translateY(0);
+}
+
+
+.consent-banner[hidden] {
+  display: none;
+}
+
+
+.consent-banner .container {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  align-items: center;
+  text-align: center;
+}
+
+
+.consent-banner__actions {
+  display: flex;
+  gap: var(--space-sm);
+  flex-shrink: 0;
+}
+
+
+@media (min-width: 40rem) {
+  .consent-banner .container {
+    flex-direction: row;
+    justify-content: space-between;
+    text-align: left;
+  }
+}
+
+
+@keyframes fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(1rem);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+.animate-fade-in {
+  animation: fade-in-up 0.5s ease-out both;
+}
+
+
+.animate-fade-in--delayed {
+  animation: fade-in-up 0.5s ease-out 0.15s both;
+}
+
+
+
+/* Status page helpers (thank-you / 404) */
+.u-text-center {
+  text-align: center;
+}
+
+
+.u-eyebrow {
+  color: var(--accent);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin-bottom: var(--space-sm);
+}
+
+
+.u-mb-md {
+  margin-bottom: var(--space-md);
+}
+
+
+/* Respect reduced motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .site-header,
+  .site-nav,
+  .nav-toggle-bar,
+  .scroll-top,
+  .accordion__item summary,
+  .accordion__item summary::before,
+  .socials__link,
+  a,
+  .button,
+  .consent-banner {
+    transition: none;
+  }
+
+  .section--surface,
+  .join__bg,
+  .next-race-banner--desktop,
+  .next-race-message {
+    background-attachment: scroll;
+  }
+
+  .animate-fade-in,
+  .animate-fade-in--delayed {
+    animation: none;
+  }
+}
+
+
+/* Skip link — first focusable element, only visible on focus */
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 100;
+  padding: var(--space-xs) var(--space-sm);
+  background-color: var(--accent);
+  color: var(--bg);
+  font-weight: 700;
+}
+
+
+.skip-link:focus-visible {
+  left: 0;
+}
+}

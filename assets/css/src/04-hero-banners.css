@@ -1,0 +1,176 @@
+@layer components {
+
+.site-nav__summary:focus-visible {
+  outline: 0.15rem solid var(--accent);
+  outline-offset: 0.15rem;
+}
+
+
+.hero {
+  position: relative;
+  padding: var(--space-xl) 0;
+  text-align: center;
+  background-color: var(--bg);
+  overflow: hidden;
+}
+
+
+.hero .container {
+  position: relative;
+  z-index: 1;
+}
+
+
+.hero__bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background-image: url('../images/hero/hero-800w.webp');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  pointer-events: none;
+}
+
+
+.hero__bg::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-color: var(--bg);
+  opacity: 0.6;
+}
+
+
+/* Tablet hero: full-resolution mobile artwork (desktop swaps to hero_desk.webp at 64rem).
+   Breakpoints must match the <link rel="preload" media> queries in index.html. */
+@media (min-width: 40rem) and (max-width: 63.99rem) {
+  /* .join__bg shares the file so tablets download only one hero image */
+  .hero__bg,
+  .join__bg {
+    background-image: url('../images/hero/hero.webp');
+  }
+}
+
+
+#join {
+  position: relative;
+  overflow: hidden;
+}
+
+
+#join .container {
+  position: relative;
+  z-index: 1;
+}
+
+
+.join__bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background-image: url('../images/hero/hero-800w.webp');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  opacity: 0.2;
+  pointer-events: none;
+}
+
+
+.join__bg::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-color: var(--bg);
+  opacity: 0.5;
+}
+
+
+.hero__eyebrow {
+  font-size: clamp(1rem, 3vw, 1.25rem);
+  font-weight: 700;
+  color: var(--accent);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin-bottom: var(--space-sm);
+}
+
+
+.hero-tagline {
+  font-size: clamp(1.1rem, 4vw, 1.5rem);
+  max-width: 45ch;
+  margin-inline: auto;
+  margin-bottom: var(--space-lg);
+}
+
+
+.about-tagline {
+  font-size: clamp(1.25rem, 4vw, 1.5rem);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text);
+  text-align: center;
+  margin-top: var(--space-lg);
+}
+
+
+.about-signoff {
+  text-align: center;
+  color: var(--muted);
+}
+
+
+/* Racing banner */
+.racing-banner {
+  background-color: var(--surface);
+  border-top: 1px solid var(--border);
+  border-bottom: 2px solid var(--accent);
+  padding: var(--space-sm) 0;
+}
+
+
+.racing-banner__content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-sm);
+}
+
+
+.racing-banner__text {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: var(--space-xs);
+}
+
+
+.racing-banner__line {
+  margin: 0;
+  font-weight: 700;
+  font-size: clamp(1rem, 4.5vw, 2.5rem);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  line-height: 1.2;
+  color: var(--text);
+}
+
+
+.racing-banner__line--green {
+  color: var(--accent);
+}
+
+
+.racing-banner__line--white {
+  color: var(--text);
+}
+
+
+.racing-banner__dot {
+  display: none;
+}
+}

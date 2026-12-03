@@ -1,0 +1,219 @@
+@layer components {
+
+.hero__socials .socials__link {
+  min-width: 2.75rem;
+  min-height: 2.75rem;
+  width: 2.75rem;
+  height: 2.75rem;
+  font-size: 1rem;
+}
+
+.application__back {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-xs);
+  min-height: 2.75rem;
+  margin-bottom: var(--space-md);
+  color: var(--secondary);
+  text-decoration: none;
+}
+
+.application__back:hover,
+.application__back:focus-visible {
+  color: var(--accent);
+}
+
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.75rem;
+  padding: 0.85rem 1.75rem;
+  background-color: var(--accent);
+  color: var(--bg);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  border-radius: var(--radius);
+  border: 2px solid var(--accent);
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+
+.button:hover {
+  background-color: transparent;
+  color: var(--accent);
+}
+
+
+.button:focus-visible {
+  outline: 0.15rem solid var(--text);
+  outline-offset: 0.15rem;
+}
+
+
+.button--secondary {
+  background-color: transparent;
+  color: var(--text);
+  border-color: var(--text);
+}
+
+
+.button--secondary:hover,
+.button--secondary:focus-visible {
+  background-color: var(--text);
+  color: var(--bg);
+  border-color: var(--text);
+}
+
+
+.scroll-top {
+  position: fixed;
+  right: var(--space-md);
+  bottom: var(--space-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 2.75rem;
+  min-height: 2.75rem;
+  background-color: var(--accent);
+  color: var(--text);
+  border: 2px solid var(--accent);
+  border-radius: 50%;
+  font-size: 1.25rem;
+  cursor: pointer;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(0.5rem);
+  transition: opacity 0.2s ease, visibility 0.2s ease, transform 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+  z-index: 20;
+}
+
+
+.scroll-top.is-visible {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+
+.scroll-top:hover,
+.scroll-top:focus-visible {
+  background-color: transparent;
+  color: var(--accent);
+}
+
+
+.scroll-top:focus-visible {
+  outline: 0.15rem solid var(--text);
+  outline-offset: 0.15rem;
+}
+
+
+.scroll-top i, .scroll-top .icon {
+  font-size: 1.75rem;
+}
+
+
+.section {
+  padding: var(--space-xl) 0;
+}
+
+
+.section--surface {
+  background-color: var(--surface);
+  background-image: repeating-conic-gradient(rgba(255, 255, 255, 0.05) 0% 25%, var(--surface) 0% 50%);
+  background-size: 3rem 3rem;
+  background-attachment: scroll;
+  border-block: 1px solid var(--border);
+}
+
+
+.grid {
+  display: grid;
+  gap: var(--space-md);
+}
+
+
+.grid--gallery {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+  margin-top: var(--space-lg);
+}
+
+
+.grid--cards {
+  grid-template-columns: 1fr;
+  margin-top: var(--space-lg);
+}
+
+
+#about .grid--cards + h3 {
+  margin-top: var(--space-lg);
+}
+
+
+.card {
+  position: relative;
+  padding: var(--space-md);
+  background-color: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+
+.card h3 {
+  color: var(--accent);
+}
+
+
+.card__logo {
+  position: absolute;
+  right: var(--space-md);
+  bottom: var(--space-md);
+  width: 4rem;
+  height: auto;
+}
+
+
+/* Organiser cards: logo sits beside the organiser name */
+#about .card {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  column-gap: var(--space-md);
+}
+
+
+#about .card__logo {
+  position: static;
+  grid-column: 1;
+  grid-row: 1 / span 2;
+  width: clamp(4.5rem, 18vw, 8rem);
+}
+
+
+#about .card h3 {
+  grid-column: 2;
+  grid-row: 1;
+  align-self: end;
+  margin-bottom: var(--space-xs);
+}
+
+
+#about .card p {
+  grid-column: 2;
+  grid-row: 2;
+  align-self: start;
+  margin-bottom: 0;
+}
+
+
+.race-night__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-md);
+  margin-top: var(--space-lg);
+}
+}

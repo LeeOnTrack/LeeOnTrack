@@ -1,0 +1,197 @@
+@layer components {
+
+.gallery__desc {
+  display: block;
+  font-size: 0.875rem;
+  color: var(--muted);
+}
+
+
+.gallery__card:focus-visible {
+  outline: 0.15rem solid var(--accent);
+  outline-offset: 0.15rem;
+}
+
+
+.gallery-modal {
+  width: min(90vw, 60rem);
+  max-height: 90vh;
+  padding: var(--space-md);
+  background-color: var(--card);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+
+
+.gallery-modal::backdrop {
+  background-color: rgba(5, 8, 6, 0.9);
+}
+
+
+.gallery-modal__close-form {
+  margin: 0 0 var(--space-sm);
+  text-align: right;
+}
+
+
+.gallery-modal__close {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  padding: 0;
+  background-color: transparent;
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  font-size: 1.5rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+
+.gallery-modal__close:hover,
+.gallery-modal__close:focus-visible {
+  background-color: var(--surface);
+  color: var(--accent);
+}
+
+
+.gallery-modal__image {
+  width: 100%;
+  height: auto;
+  max-height: 70vh;
+  object-fit: contain;
+  border-radius: var(--radius);
+}
+
+
+.gallery-modal__title {
+  display: block;
+  margin-top: var(--space-md);
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+
+.gallery-modal__desc {
+  display: block;
+  margin-top: var(--space-xs);
+  color: var(--muted);
+}
+
+
+.gallery-week {
+  margin-top: var(--space-xl);
+  padding-top: var(--space-lg);
+  border-top: 1px solid var(--border);
+}
+
+
+.gallery-week:first-of-type {
+  margin-top: 0;
+  padding-top: 0;
+  border-top: none;
+}
+
+
+.gallery-week .gallery__accordion > summary {
+  margin-bottom: var(--space-sm);
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: var(--text);
+  cursor: pointer;
+  list-style: none;
+  position: relative;
+  padding-right: 2rem;
+}
+
+
+.gallery-week .gallery__accordion > summary::-webkit-details-marker {
+  display: none;
+}
+
+
+.gallery-week .gallery__accordion > summary::after {
+  content: '+';
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+
+.gallery-week .gallery__accordion[open] > summary::after {
+  content: '−';
+}
+
+
+.gallery-week > p {
+  margin-bottom: var(--space-lg);
+  color: var(--muted);
+}
+
+
+.gallery__back {
+  margin-top: var(--space-lg);
+  text-align: center;
+}
+
+
+.gallery__back .button {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-xs);
+}
+
+
+/* Breathing room under the View Full Gallery button inside the accordion card */
+.gallery__accordion-content .gallery__back {
+  padding-bottom: var(--space-lg);
+}
+
+
+/* Pimax ad banner sits just below the gallery accordion */
+.gallery__partner {
+  margin-top: var(--space-lg);
+}
+
+
+.site-footer {
+  padding: var(--space-xl) 0 var(--space-lg);
+  border-top: 1px solid var(--border);
+}
+
+
+.footer__grid {
+  display: grid;
+  gap: var(--space-lg);
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+}
+
+
+.footer__brand-name {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  color: var(--text);
+  letter-spacing: 0.05em;
+}
+
+
+.footer__brand-name:hover {
+  color: var(--accent);
+}
+
+
+.footer__brand p,
+.footer__legal {
+  font-size: 0.875rem;
+  color: var(--muted);
+}
+}

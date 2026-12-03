@@ -1,0 +1,191 @@
+@layer components {
+
+.standings > .accordion__item {
+  border-inline: none;
+  border-bottom: none;
+  border-radius: 0;
+}
+
+
+.standings > .accordion__item > .accordion__content {
+  padding-inline: 0;
+}
+
+
+.standings > .accordion__item > .accordion__content > .race-night__meta {
+  max-width: 54rem;
+  margin-inline: auto;
+  padding-inline: var(--space-sm);
+}
+
+
+.standings__table th,
+.standings__table td {
+  padding: var(--space-xs) var(--space-sm);
+  text-align: left;
+  white-space: nowrap;
+}
+
+
+.standings__table thead th {
+  color: var(--muted);
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  border-bottom: 1px solid var(--border);
+}
+
+
+
+.standings__table tbody tr {
+  border-bottom: 1px solid var(--border);
+  transition: background-color 0.15s ease;
+}
+
+
+.standings__table tbody tr:last-child {
+  border-bottom: none;
+}
+
+
+.standings__table tbody tr:hover {
+  background-color: rgba(255, 255, 255, 0.04);
+}
+
+
+.standings__cell--pos {
+  width: 1%;
+}
+
+
+.standings__cell--num {
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+  color: var(--muted);
+}
+
+
+.standings__points {
+  font-weight: 700;
+  color: var(--secondary);
+}
+
+
+.standings__driver {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-xs);
+  font-weight: 600;
+  color: var(--text);
+}
+
+
+.standings__dot {
+  flex: none;
+  width: 0.65rem;
+  height: 0.65rem;
+  border-radius: 50%;
+  background-color: var(--dot, var(--accent));
+}
+
+
+/* Driver dot palette. Classes replace inline style="--dot:..." so the strict CSP
+   (style-src 'self') is never violated. Suffix = hex, emitted by update_results.js. */
+.standings__dot--f5b942 { --dot: #f5b942; }
+
+.standings__dot--9ece6a { --dot: #9ece6a; }
+
+.standings__dot--f7768e { --dot: #f7768e; }
+
+.standings__dot--ff9e64 { --dot: #ff9e64; }
+
+.standings__dot--bb9af7 { --dot: #bb9af7; }
+
+.standings__dot--b4f9f8 { --dot: #b4f9f8; }
+
+.standings__dot--73daca { --dot: #73daca; }
+
+.standings__dot--7aa2f7 { --dot: #7aa2f7; }
+
+.standings__dot--e0aaff { --dot: #e0aaff; }
+
+.standings__dot--2ac3de { --dot: #2ac3de; }
+
+
+.standings__driver .standings__dot + span {
+  display: inline-flex;
+  flex-direction: column;
+}
+
+
+.standings__sub {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 400;
+  color: var(--muted);
+}
+
+
+.standings__fl {
+  color: #bb9af7;
+  font-weight: 700;
+}
+
+
+.standings__table--results {
+  min-width: 62rem;
+}
+
+
+.standings__link {
+  align-self: stretch;
+  margin-top: var(--space-md);
+  text-align: center;
+}
+
+
+.standings__link i, .standings__link .icon {
+  margin-left: var(--space-xs);
+}
+
+
+@media (min-width: 40rem) {
+  .standings__link {
+    align-self: center;
+    margin-top: var(--space-lg);
+  }
+}
+
+
+.race-night__card--standings + .race-night__card--standings {
+  margin-top: var(--space-lg);
+}
+
+
+.results-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-xs);
+  margin: var(--space-md) 0 var(--space-lg);
+}
+
+
+.results-nav a {
+  padding: var(--space-xs) var(--space-sm);
+  background-color: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  color: var(--text);
+  font-size: 0.9rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+
+.results-nav a:hover,
+.results-nav a:focus-visible {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+}

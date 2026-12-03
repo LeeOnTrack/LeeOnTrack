@@ -1,0 +1,35 @@
+@layer components {
+
+.accordion__content h3 {
+  margin: var(--space-md) 0 var(--space-sm);
+  color: var(--accent);
+}
+
+
+.accordion__content .standings + h3 {
+  margin-top: var(--space-lg);
+  padding-top: var(--space-md);
+  border-top: 1px solid var(--border);
+}
+
+
+.accordion__content .standings {
+  margin-top: var(--space-sm);
+}
+
+
+/* Mobile/tablet: sticky table headers — rows scroll under the
+   column headings inside the .standings box */
+@media (max-width: 63.99rem) {
+  .standings {
+    max-height: 65vh;
+  }
+
+  .standings__table thead th {
+    position: sticky;
+    top: 0;
+    z-index: 2;
+    background-color: var(--card);
+  }
+}
+}

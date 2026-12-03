@@ -1,0 +1,200 @@
+@layer components {
+
+.footer__logo {
+  display: block;
+  width: min(100%, 13rem);
+  height: auto;
+  margin-top: var(--space-sm);
+}
+
+
+.page-logo {
+  display: block;
+  margin: 0 auto var(--space-md);
+  max-width: 8rem;
+  height: auto;
+}
+
+
+.footer__nav ul,
+.footer__legal ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+}
+
+
+.footer__nav a,
+.footer__legal a {
+  display: inline-flex;
+  align-items: center;
+  min-width: 2.75rem;
+  min-height: 2.75rem;
+  color: var(--muted);
+}
+
+
+.footer__nav a:hover,
+.footer__nav a:focus-visible,
+.footer__legal a:hover,
+.footer__legal a:focus-visible {
+  color: var(--accent);
+}
+
+
+.footer__grid .socials {
+  margin-bottom: 0;
+}
+
+
+.footer__legal p {
+  margin-top: var(--space-md);
+}
+
+
+.socials {
+  margin-bottom: var(--space-md);
+}
+
+
+.socials ul {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: var(--space-md);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+
+.socials__link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 2.75rem;
+  min-height: 2.75rem;
+  color: var(--text);
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  font-size: 1.25rem;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+
+.socials__link:hover,
+.socials__link:focus-visible {
+  color: var(--accent);
+  border-color: var(--accent);
+  background-color: var(--bg);
+}
+
+
+.socials__link:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 0.15rem var(--accent);
+}
+
+
+.accordion {
+  display: grid;
+  gap: var(--space-sm);
+  margin-top: var(--space-md);
+}
+
+
+.accordion__item {
+  scroll-margin-top: 6rem;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+
+.accordion__item summary {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  gap: var(--space-sm);
+  padding: var(--space-md);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+  list-style: none;
+}
+
+
+.accordion__item summary::-webkit-details-marker {
+  display: none;
+}
+
+
+.accordion__item summary::before {
+  content: '+';
+  flex-shrink: 0;
+  width: 1.5rem;
+  height: 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  font-weight: 700;
+  color: var(--accent);
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+
+.accordion__item[open] summary::before {
+  content: '−';
+}
+
+
+.accordion__item summary:hover {
+  background-color: var(--bg);
+}
+
+
+.accordion__item summary:focus-visible {
+  outline: none;
+  box-shadow: inset 0 0 0 0.15rem var(--accent);
+}
+
+
+.accordion__content {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 320px;
+  padding: 0 var(--space-md) var(--space-md);
+  color: var(--muted);
+}
+
+
+.accordion__content ul {
+  margin: 0 0 var(--space-md);
+  padding-left: 1.25rem;
+}
+
+
+.accordion__content > :last-child {
+  margin-bottom: 0;
+}
+
+
+/* Active Membership & Race Participation Policy Accordion */
+.accordion__item--important {
+  background-color: var(--card);
+  border: 1px solid var(--border);
+}
+
+
+.accordion__item--important > summary {
+  color: var(--accent);
+}
+}

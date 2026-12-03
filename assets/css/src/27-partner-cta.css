@@ -1,0 +1,42 @@
+@layer components {
+
+.vr-partner-banner__copy strong {
+  color: #ffffff;
+}
+
+
+.vr-partner-banner__ad {
+  display: block;
+  margin-top: 0.25rem;
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+
+.vr-partner-banner .button {
+  flex: 0 0 auto;
+  white-space: nowrap;
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+  .button--cta,
+  .button--cta i, .button--cta .icon {
+    transition: none;
+  }
+
+  .button--cta:hover,
+  .button--cta:focus-visible,
+  .button--cta:hover i, .button--cta:hover .icon,
+  .button--cta:focus-visible i, .button--cta:focus-visible .icon {
+    transform: none;
+  }
+}
+
+
+
+/* ==========================================================================
+   CSP-safe utilities: replace former inline style="" attributes. on spacing utilities mirrors the precedence inline styles had.
+   ========================================================================== */
+.u-mt-0 { margin-top: 0; }
+}

@@ -1,0 +1,26 @@
+@layer components {
+
+.accordion__item--important > summary::before {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+
+.policy-notice {
+  background-color: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: var(--space-md);
+  margin-top: var(--space-xs);
+  color: var(--text);
+}
+
+
+.policy-notice__heading {
+  color: var(--accent);
+  font-size: 1.25rem;
+  margin: 0 0 var(--space-xs);
+  text-align: center;
+  letter-spacing: 0.05em;
+}
+}

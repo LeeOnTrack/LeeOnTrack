@@ -95,7 +95,8 @@
   color: var(--muted);
   border: 1px solid var(--border);
   border-radius: var(--radius);
-  padding: 0.4rem 0.9rem;
+  min-height: 2.75rem;
+  padding: 0.5rem 1rem;
   font-size: 0.85rem;
   font-weight: 700;
   text-transform: uppercase;

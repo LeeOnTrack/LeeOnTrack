@@ -1,0 +1,38 @@
+  <a class="skip-link" href="{{SKIP_HREF}}">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="{{LOGO_HREF}}">Lee<span class="on-red">OnTrack</span></a>
+      <p class="next-race-message">
+        <span class="next-race-message__label">Next Race:</span>
+        <span class="next-race-message__date">Sunday 10th January 2027, 18:30 UK</span>
+      </p>
+      <button class="nav-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-menu">
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+      </button>
+      <nav id="nav-menu" class="site-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="{{LOGO_HREF}}">Home</a></li>
+          <li><a href="{{HOME_PREFIX}}#about">About</a></li>
+          <li class="site-nav__item--submenu">
+            <details class="site-nav__details">
+              <summary class="site-nav__summary">League</summary>
+              <ul class="site-nav__submenu">
+                <li><a href="{{HOME_PREFIX}}#league">League Overview</a></li>
+                <li><a href="{{GALLERY_HREF}}"{{CURR_GALLERY}}>Gallery</a></li>
+                <li><a href="{{HOME_PREFIX}}#code-of-conduct">Code of Conduct</a></li>
+                <li><a href="partners.html">Partners &amp; Gear</a></li>
+                <li><a href="message-board.html">Messages<span class="nav-message-indicator" aria-hidden="true" title="New message available"></span><span class="sr-only"> (new message available)</span></a></li>
+                <li><a href="application.html"{{CURR_JOIN}}>Join</a></li>
+              </ul>
+            </details>
+          </li>
+          <li><a href="{{RACE_HREF}}"{{CURR_RACE}}>Race Night</a></li>
+          <li><a href="partners.html"{{CURR_PARTNERS}}>Partners</a></li>
+          <li><a href="message-board.html"{{CURR_MSG}}>Messages<span class="nav-message-indicator" aria-hidden="true" title="New message available"></span><span class="sr-only"> (new message available)</span></a></li>
+          <li><a class="nav-cta" href="application.html"{{CURR_JOIN}}>Join</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>

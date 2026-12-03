@@ -1,0 +1,25 @@
+@layer components {
+
+/* ==========================================================================
+   POPUP MESSAGE MODAL (For Visitors)
+   ========================================================================== */
+
+.message-modal {
+  width: min(92vw, 36rem);
+  max-height: 90vh;
+  margin: auto;
+  padding: 0;
+  background-color: var(--card);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: 0 1rem 3rem rgba(0, 0, 0, 0.85), 0 0 1.5rem rgba(0, 0, 0, 0.5);
+  overflow: hidden;
+}
+
+
+.message-modal::backdrop {
+  background-color: rgba(5, 8, 6, 0.88);
+  backdrop-filter: blur(4px);
+}
+}

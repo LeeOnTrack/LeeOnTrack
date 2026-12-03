@@ -131,7 +131,8 @@
   pointer-events: none;
 }
 
-.application__submit i {
+.application__submit i,
+.application__submit .icon {
   margin-left: var(--space-xs);
 }
 
@@ -177,6 +178,7 @@
   display: inline-flex;
   align-items: center;
   gap: var(--space-xs);
+  min-height: 2.75rem;
   margin-bottom: var(--space-md);
   color: var(--secondary);
   text-decoration: none;

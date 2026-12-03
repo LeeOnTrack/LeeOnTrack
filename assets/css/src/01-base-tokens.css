@@ -1,0 +1,169 @@
+@layer base, layout, components, utilities;
+
+@layer base {
+/* ==========================================================================
+   LeeOnTrack Master Stylesheet
+   Source file for human editing — run `node tools/minify.js` after changes
+   so assets/css/styles.min.css and HTML cache-busting hashes stay in sync.
+
+   Table of Contents:
+     1. Design Tokens & Base Typography (:root, *, h1-h3)
+     2. Header, Mobile Nav & Desktop Dropdown
+     3. Hero, Join Backdrop & Racing Banner
+     4. Cards, Grids, About & Standings Tables
+     5. Gallery, Rig Showcase, Footer & Accordions
+     6. Responsive Media Queries (40rem / 48rem / 64rem)
+     7. GDPR Consent Banner & Application Forms
+     8. Race Night Spotlight, Schedule & Season Archive
+     9. Message Board & Announcement Modal
+    10. Partners & Pimax Gear Page
+    11. Bio Links Hub (/links/)
+    12. CSP-Safe Utilities & Redirect Stubs
+   ========================================================================== */
+
+:root {
+  --bg: #050806;
+  --surface: #0d130f;
+  --card: #121a14;
+  --text: #ffffff;
+  --muted: #c8d1cb;
+  --accent: #28e564;
+  --secondary: #4ade80;
+  --border: #223529;
+
+  --space-xs: 0.5rem;
+  --space-sm: 1rem;
+  --space-md: 1.5rem;
+  --space-lg: clamp(1.75rem, 4vw, 3rem);
+  --space-xl: clamp(2.5rem, 8vw, 6rem);
+
+  --radius: 0.5rem;
+  --max-width: 75rem;
+  --font-display: Impact, Haettenschweiler, "Arial Narrow Bold", "DIN Condensed", "Bahnschrift Condensed", "Roboto Condensed", "Franklin Gothic Bold", sans-serif;
+}
+
+
+* {
+  box-sizing: border-box;
+}
+
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 4.5rem;
+}
+
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  background-color: var(--bg);
+  color: var(--text);
+}
+
+
+img,
+picture,
+svg,
+video {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.svg-sprite {
+  position: absolute;
+  width: 0;
+  height: 0;
+  overflow: hidden;
+}
+
+.icon {
+  width: 1em;
+  height: 1em;
+  display: inline-block;
+  vertical-align: -0.125em;
+  flex-shrink: 0;
+}
+
+.icon--spin {
+  animation: icon-spin 1s linear infinite;
+}
+
+@keyframes icon-spin {
+  to { transform: rotate(360deg); }
+}
+
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-display);
+  line-height: 1.1;
+  letter-spacing: 0.05em;
+  margin: 0 0 var(--space-sm);
+  color: var(--text);
+}
+
+
+h1 {
+  font-size: clamp(2.75rem, 12vw, 6rem);
+}
+
+
+h2 {
+  font-size: clamp(2rem, 8vw, 3.5rem);
+}
+
+
+h3 {
+  font-size: clamp(1.25rem, 5vw, 1.75rem);
+}
+
+
+#code-of-conduct h2 {
+  margin-bottom: clamp(1rem, 2.5vw, 1.75rem);
+}
+
+
+.on-red {
+  color: #ff3333;
+}
+
+
+p {
+  margin: 0 0 var(--space-md);
+  color: var(--muted);
+}
+
+
+a {
+  color: var(--secondary);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+
+a:hover {
+  color: var(--accent);
+}
+
+
+a:focus-visible {
+  outline: 0.15rem solid var(--accent);
+  outline-offset: 0.15rem;
+}
+
+
+.container {
+  width: min(100% - var(--space-md) * 2, var(--max-width));
+  margin-inline: auto;
+}
+
+
+.container--narrow {
+  width: min(100% - var(--space-md) * 2, 50rem);
+}
+}

@@ -24,6 +24,7 @@
 .partner-card__promo {
   align-self: flex-start;
   width: 100%;
+  min-height: 2.75rem;
   justify-content: center;
   background: rgba(40, 229, 100, 0.1);
   color: var(--accent);
@@ -36,7 +37,8 @@
   letter-spacing: 0.04em;
 }
 
-.partner-card__promo i {
+.partner-card__promo i,
+.partner-card__promo .icon {
   font-size: 0.75rem;
 }
 

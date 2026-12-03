@@ -1,0 +1,9 @@
+@layer components {
+
+.legal-content {
+  padding: var(--space-md);
+  background-color: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+}
